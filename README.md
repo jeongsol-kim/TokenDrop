@@ -4,11 +4,11 @@
 ![Main](asset/main.png)
 
 ## Abstract
-- Text-based image editing has recently been reinterpreted in large **multimodal transformers** as conditional generation, where source image tokens are added to the input sequence.
+- Text-based image editing models, like Flux-Kontext and Qwen-Image-Edit, are conditioned diffusion model, where the source image tokens are given to the input sequence of transformer.
 
-- While effective, this design introduces substantial **computational overhead** in attention layers.
+- While effective, it is **computationally expensive** due to attention layers.
 
-- To mitigate this drawback, we present an efficient text-based image editing method called **TokenDrop** by adaptively dropping source tokens and introducing source-consistency regularization.
+- To mitigate this, we propose a method called TokenDrop, that **adaptively drops source tokens and reuses dropped token inside of diffusion sampling process**.
 
 - Across FluxKontext and Qwen-Image-Edit, our training-free method achieves an average 22.4% inference speed improvement on PIEBench while better preserving non-edited regions. It delivers up to 1.8x speedup at 1024 resolution and 2x at 2048 resolution.
 
@@ -58,5 +58,9 @@ You can adjust these arguments to control the editing behavior, speed, and quali
 ## Citation
 If you find this project helpful, please consider citing it.
 ```
-TBA
+@inproceedings{kimaccelerated,
+  title={Accelerated Image Editing via Consistency-Aware Source Token Pruning},
+  author={Kim, Jeongsol and Ye, Jong Chul and Wang, Yufei and Wang, Jian},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems}
+}
 ```
