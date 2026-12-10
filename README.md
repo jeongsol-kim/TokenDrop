@@ -1,4 +1,4 @@
-# TokenDrop: Efficient Image Editing by Source Token Drop with Consistency Regularization
+# Accelerated Image Editing via Consistency-Aware Source Token Pruning
 
 
 ![Main](asset/main.png)
