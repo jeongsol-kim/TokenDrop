@@ -1,7 +1,7 @@
 # TokenDrop: Efficient Image Editing by Source Token Drop with Consistency Regularization
 
 
-![Main](asset/main.pdf)
+![Main](asset/main.png)
 
 ## Abstract
 - Text-based image editing models, like Flux-Kontext and Qwen-Image-Edit, are conditioned diffusion model, where the source image tokens are given to the input sequence of transformer.
